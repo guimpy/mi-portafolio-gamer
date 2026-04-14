@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FrijoGVC | Portafolio 3D</title>
+    <meta name="description" content="Portafolio de desarrollador web y creativo 3D.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="canvas-container"></div>
+    
+    <nav>
+        <div class="logo">FrijoGVC.dev</div>
+        <ul class="nav-links">
+            <li><a href="#about">Sobre Mí</a></li>
+            <li><a href="#skills">Habilidades</a></li>
+            <li><a href="#projects">Proyectos</a></li>
+            <li><a href="#contact">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="hero" class="glass-panel">
+            <h1>Hola, soy <span class="gradient-text">FrijoGVC</span></h1>
+            <h2>Desarrollador Web & Artista 3D</h2>
+            <p>Fusionando código y diseño para crear experiencias inmersivas.</p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn primary">Ver Trabajo</a>
+                <a href="#contact" class="btn secondary">Hablemos</a>
+            </div>
+        </section>
+
+        <section id="about" class="glass-panel">
+            <h2>Sobre Mí</h2>
+            <p>Soy un desarrollador apasionado por las tecnologías web modernas y la integración de gráficos 3D interactivos en el navegador. Utilizo herramientas como Blender y Three.js para dar vida a interfaces aburridas.</p>
+        </section>
+
+        <section id="skills" class="glass-panel">
+            <h2>Habilidades Técnicas</h2>
+            <div class="skills-grid">
+                <div class="skill-card">JavaScript / ES6+</div>
+                <div class="skill-card">HTML5 & CSS3</div>
+                <div class="skill-card">Three.js & WebGL</div>
+                <div class="skill-card">Blender (Modelado & Animación)</div>
+                <div class="skill-card">React.js</div>
+                <div class="skill-card">Node.js</div>
+            </div>
+        </section>
+
+        <section id="projects" class="glass-panel">
+            <h2>Proyectos Destacados</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Nexus E-Commerce</h3>
+                    <p>Una tienda online con previsualización de productos en 3D interactivo. Creado con React y Three.js.</p>
+                    <a href="#" class="btn-small">Ver Más</a>
+                </div>
+                <div class="project-card">
+                    <h3>CyberCity Metaverse</h3>
+                    <p>Experiencia inmersiva multijugador para el navegador utilizando WebSockets y web 3D.</p>
+                    <a href="#" class="btn-small">Ver Más</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="glass-panel">
+            <h2>Contacto</h2>
+            <p>¿Tienes un proyecto en mente? ¡Construyamos algo increíble juntos!</p>
+            <form id="contact-form">
+                <input type="text" placeholder="Tu Nombre" required>
+                <input type="email" placeholder="Tu Correo" required>
+                <textarea placeholder="Tu Mensaje" rows="4" required></textarea>
+                <button type="submit" class="btn primary">Enviar Mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
